@@ -4,9 +4,9 @@
  */
 const FALLBACK = {
   desktop: {
-    version: "1.17.3",
-    url: "https://github.com/ISizeITA/LoreVortex-releases/releases/download/v1.17.3/LoreVortex_1.17.3_x64-setup.exe",
-    assetName: "LoreVortex_1.17.3_x64-setup.exe",
+    version: "1.20.1",
+    url: "https://github.com/ISizeITA/LoreVortex-releases/releases/download/v1.20.1/LoreVortex_1.20.1_x64-setup.exe",
+    assetName: "LoreVortex_1.20.1_x64-setup.exe",
   },
   mobile: {
     version: "1.17.3",
@@ -89,6 +89,7 @@ export function applyReleaseLinks(root, data) {
     }
   });
 }
+
 
 
 
